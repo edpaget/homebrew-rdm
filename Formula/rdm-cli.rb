@@ -1,25 +1,25 @@
 class RdmCli < Formula
   desc "CLI for managing project roadmaps, phases, and tasks"
   homepage "https://github.com/edpaget/rdm"
-  version "0.24.1"
+  version "0.25.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/edpaget/rdm/releases/download/v0.24.1/rdm-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "cc655e516305bb1fc37fc95192e9e92650c4adca32267084907d2a866b0b6a4b"
+      url "https://github.com/edpaget/rdm/releases/download/v0.25.0/rdm-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "711146ab503a9ede5ef4d5554f5c27559f1d362c7abd849ff0d0204c62bfcf0c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/edpaget/rdm/releases/download/v0.24.1/rdm-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "f85593ec09ace2498c64447fccaaed4fe6d8405ff5821d4a01fa9991600531a6"
+      url "https://github.com/edpaget/rdm/releases/download/v0.25.0/rdm-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "12e5a2e8dcbc389e74e26a0e71f7c115364ac12991233cdd83b04f9d694557af"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/edpaget/rdm/releases/download/v0.24.1/rdm-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "83bc5b9e2962231d1d4f1edae31766395edcfdec508eeeb8b6327f8779dbb35d"
+      url "https://github.com/edpaget/rdm/releases/download/v0.25.0/rdm-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d38745451dd5fedac04f7c6bc1aea9e7d92f8319a6f1685973a79c0701639e38"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/edpaget/rdm/releases/download/v0.24.1/rdm-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1f007616059005cbe2a2dc0d7da2f6f5df4f1bc28e90319a4d6b7339ab362442"
+      url "https://github.com/edpaget/rdm/releases/download/v0.25.0/rdm-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "796bfaa1d471b13e4cba42bd2e3648af0dd70965c44ab50273f6d4b3c72fc8a8"
     end
   end
   license "GPL-3.0-or-later"
